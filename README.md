@@ -1,4 +1,4 @@
-# IBM Watson Studio Article Recommender 🗋
+# IBM Watson Studio Article Recommender 📰
 
 A recommendation engine for the IBM Watson Studio community. It uses 45,993 user–article interactions to compare four ways of suggesting articles: popularity ranking, user-user collaborative filtering, content-based clustering, and SVD matrix factorization. Each method is matched to the type of user it serves best, from brand-new visitors to long-time readers.
 
@@ -94,7 +94,7 @@ Every cell in the user-item matrix is a 0 or a 1, with no missing values, so sta
 
 - **Accuracy is misleading here.** Fewer than 1.3% of the matrix cells are 1s, so predicting 0 everywhere would already score above 98%. The accuracy line stays near 1.0 at every setting.
 - **Precision** reaches about 1.0 by around 100 features.
-- **Recall** is the metric that moves. It climbs steeply to roughly 0.85–0.88 at **200 features**, then flattens.
+- **Recall** is the metric that moves. It climbs steeply to roughly 0.84 at **200 features**, then flattens.
 
 **Decision:** 200 latent features. This is the elbow of the recall curve. Beyond it, extra features mainly help the model reproduce the exact matrix it was trained on, and by around 700 features it has effectively memorized the data.
 
